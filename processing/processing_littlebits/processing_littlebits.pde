@@ -39,7 +39,7 @@ void setup(){
   // count, starting with 0, the listed serial ports until you reach your littleBits Arduino;
   // place that number in the command below
   // EXAMPLE: mySerialPort = new Serial(this, Serial.list()[ your serial port number ], 9600);
-  mySerialPort = new Serial(this, Serial.list()[1], 9600);
+  mySerialPort = new Serial(this, Serial.list()[5], 9600);
   mySerialPort.bufferUntil('\n');
 }
 
